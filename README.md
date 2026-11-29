@@ -324,6 +324,7 @@
 | [3271-hash-divided-string](https://github.com/adityaYadav630/Leetcode/tree/master/3271-hash-divided-string) |
 | [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/adityaYadav630/Leetcode/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/adityaYadav630/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
+| [3582-generate-tag-for-video-caption](https://github.com/adityaYadav630/Leetcode/tree/master/3582-generate-tag-for-video-caption) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/adityaYadav630/Leetcode/tree/master/3863-minimum-operations-to-sort-a-string) |
 ## Breadth-First Search
 |  |
@@ -380,6 +381,7 @@
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/adityaYadav630/Leetcode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3271-hash-divided-string](https://github.com/adityaYadav630/Leetcode/tree/master/3271-hash-divided-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/adityaYadav630/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
+| [3582-generate-tag-for-video-caption](https://github.com/adityaYadav630/Leetcode/tree/master/3582-generate-tag-for-video-caption) |
 ## Sliding Window
 |  |
 | ------- |
