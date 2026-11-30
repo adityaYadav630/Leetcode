@@ -10,6 +10,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/adityaYadav630/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0215-kth-largest-element-in-an-array](https://github.com/adityaYadav630/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0238-product-of-array-except-self](https://github.com/adityaYadav630/Leetcode/tree/master/0238-product-of-array-except-self) |
+| [0268-missing-number](https://github.com/adityaYadav630/Leetcode/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/adityaYadav630/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/adityaYadav630/Leetcode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/adityaYadav630/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -67,6 +68,7 @@
 | [0001-two-sum](https://github.com/adityaYadav630/Leetcode/tree/master/0001-two-sum) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/adityaYadav630/Leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/adityaYadav630/Leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0268-missing-number](https://github.com/adityaYadav630/Leetcode/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/adityaYadav630/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/adityaYadav630/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0423-reconstruct-original-digits-from-english](https://github.com/adityaYadav630/Leetcode/tree/master/0423-reconstruct-original-digits-from-english) |
@@ -102,6 +104,7 @@
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/adityaYadav630/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
+| [0268-missing-number](https://github.com/adityaYadav630/Leetcode/tree/master/0268-missing-number) |
 | [0295-find-median-from-data-stream](https://github.com/adityaYadav630/Leetcode/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/adityaYadav630/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/adityaYadav630/Leetcode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
@@ -172,6 +175,7 @@
 | [0173-binary-search-tree-iterator](https://github.com/adityaYadav630/Leetcode/tree/master/0173-binary-search-tree-iterator) |
 | [0222-count-complete-tree-nodes](https://github.com/adityaYadav630/Leetcode/tree/master/0222-count-complete-tree-nodes) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/adityaYadav630/Leetcode/tree/master/0230-kth-smallest-element-in-a-bst) |
+| [0268-missing-number](https://github.com/adityaYadav630/Leetcode/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/adityaYadav630/Leetcode/tree/master/0367-valid-perfect-square) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/adityaYadav630/Leetcode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0700-search-in-a-binary-search-tree](https://github.com/adityaYadav630/Leetcode/tree/master/0700-search-in-a-binary-search-tree) |
@@ -222,6 +226,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/adityaYadav630/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0231-power-of-two](https://github.com/adityaYadav630/Leetcode/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/adityaYadav630/Leetcode/tree/master/0258-add-digits) |
+| [0268-missing-number](https://github.com/adityaYadav630/Leetcode/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/adityaYadav630/Leetcode/tree/master/0292-nim-game) |
 | [0342-power-of-four](https://github.com/adityaYadav630/Leetcode/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/adityaYadav630/Leetcode/tree/master/0367-valid-perfect-square) |
@@ -427,6 +432,7 @@
 | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/adityaYadav630/Leetcode/tree/master/0222-count-complete-tree-nodes) |
 | [0231-power-of-two](https://github.com/adityaYadav630/Leetcode/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/adityaYadav630/Leetcode/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/adityaYadav630/Leetcode/tree/master/0342-power-of-four) |
 | [1386-cinema-seat-allocation](https://github.com/adityaYadav630/Leetcode/tree/master/1386-cinema-seat-allocation) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/adityaYadav630/Leetcode/tree/master/3644-maximum-k-to-sort-a-permutation) |
