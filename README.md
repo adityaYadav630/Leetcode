@@ -261,6 +261,7 @@
 | [3871-count-commas-in-range-ii](https://github.com/adityaYadav630/Leetcode/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/adityaYadav630/Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/adityaYadav630/Leetcode/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3986-number-of-elapsed-seconds-between-two-times](https://github.com/adityaYadav630/Leetcode/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
 ## Enumeration
 |  |
 | ------- |
@@ -336,6 +337,7 @@
 | [3498-reverse-degree-of-a-string](https://github.com/adityaYadav630/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
 | [3582-generate-tag-for-video-caption](https://github.com/adityaYadav630/Leetcode/tree/master/3582-generate-tag-for-video-caption) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/adityaYadav630/Leetcode/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3986-number-of-elapsed-seconds-between-two-times](https://github.com/adityaYadav630/Leetcode/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
 ## Breadth-First Search
 |  |
 | ------- |
