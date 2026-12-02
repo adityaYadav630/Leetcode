@@ -176,6 +176,7 @@
 | [0222-count-complete-tree-nodes](https://github.com/adityaYadav630/Leetcode/tree/master/0222-count-complete-tree-nodes) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/adityaYadav630/Leetcode/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0268-missing-number](https://github.com/adityaYadav630/Leetcode/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/adityaYadav630/Leetcode/tree/master/0278-first-bad-version) |
 | [0367-valid-perfect-square](https://github.com/adityaYadav630/Leetcode/tree/master/0367-valid-perfect-square) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/adityaYadav630/Leetcode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0700-search-in-a-binary-search-tree](https://github.com/adityaYadav630/Leetcode/tree/master/0700-search-in-a-binary-search-tree) |
@@ -610,4 +611,8 @@
 |  |
 | ------- |
 | [1137-n-th-tribonacci-number](https://github.com/adityaYadav630/Leetcode/tree/master/1137-n-th-tribonacci-number) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/adityaYadav630/Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
