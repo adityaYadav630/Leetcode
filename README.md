@@ -18,6 +18,7 @@
 | [0561-array-partition](https://github.com/adityaYadav630/Leetcode/tree/master/0561-array-partition) |
 | [0621-task-scheduler](https://github.com/adityaYadav630/Leetcode/tree/master/0621-task-scheduler) |
 | [0692-top-k-frequent-words](https://github.com/adityaYadav630/Leetcode/tree/master/0692-top-k-frequent-words) |
+| [0729-my-calendar-i](https://github.com/adityaYadav630/Leetcode/tree/master/0729-my-calendar-i) |
 | [0857-minimum-cost-to-hire-k-workers](https://github.com/adityaYadav630/Leetcode/tree/master/0857-minimum-cost-to-hire-k-workers) |
 | [0888-fair-candy-swap](https://github.com/adityaYadav630/Leetcode/tree/master/0888-fair-candy-swap) |
 | [0942-di-string-match](https://github.com/adityaYadav630/Leetcode/tree/master/0942-di-string-match) |
@@ -181,6 +182,7 @@
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/adityaYadav630/Leetcode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0700-search-in-a-binary-search-tree](https://github.com/adityaYadav630/Leetcode/tree/master/0700-search-in-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/adityaYadav630/Leetcode/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0729-my-calendar-i](https://github.com/adityaYadav630/Leetcode/tree/master/0729-my-calendar-i) |
 | [0754-reach-a-number](https://github.com/adityaYadav630/Leetcode/tree/master/0754-reach-a-number) |
 | [0888-fair-candy-swap](https://github.com/adityaYadav630/Leetcode/tree/master/0888-fair-candy-swap) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/adityaYadav630/Leetcode/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
@@ -355,6 +357,7 @@
 | [0295-find-median-from-data-stream](https://github.com/adityaYadav630/Leetcode/tree/master/0295-find-median-from-data-stream) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/adityaYadav630/Leetcode/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/adityaYadav630/Leetcode/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0729-my-calendar-i](https://github.com/adityaYadav630/Leetcode/tree/master/0729-my-calendar-i) |
 | [1357-apply-discount-every-n-orders](https://github.com/adityaYadav630/Leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [2526-find-consecutive-integers-from-a-data-stream](https://github.com/adityaYadav630/Leetcode/tree/master/2526-find-consecutive-integers-from-a-data-stream) |
 ## Monotonic Stack
@@ -595,6 +598,7 @@
 ## Segment Tree
 |  |
 | ------- |
+| [0729-my-calendar-i](https://github.com/adityaYadav630/Leetcode/tree/master/0729-my-calendar-i) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/adityaYadav630/Leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## Counting Sort
 |  |
@@ -617,4 +621,8 @@
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/adityaYadav630/Leetcode/tree/master/0278-first-bad-version) |
+## Ordered Set
+|  |
+| ------- |
+| [0729-my-calendar-i](https://github.com/adityaYadav630/Leetcode/tree/master/0729-my-calendar-i) |
 <!---LeetCode Topics End-->
