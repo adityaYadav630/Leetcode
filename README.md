@@ -57,6 +57,7 @@
 | [3483-unique-3-digit-even-numbers](https://github.com/adityaYadav630/Leetcode/tree/master/3483-unique-3-digit-even-numbers) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/adityaYadav630/Leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/adityaYadav630/Leetcode/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
+| [3584-maximum-product-of-first-and-last-elements-of-a-subsequence](https://github.com/adityaYadav630/Leetcode/tree/master/3584-maximum-product-of-first-and-last-elements-of-a-subsequence) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/adityaYadav630/Leetcode/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/adityaYadav630/Leetcode/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/adityaYadav630/Leetcode/tree/master/3718-smallest-missing-multiple-of-k) |
@@ -393,6 +394,7 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/adityaYadav630/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/adityaYadav630/Leetcode/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/adityaYadav630/Leetcode/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
+| [3584-maximum-product-of-first-and-last-elements-of-a-subsequence](https://github.com/adityaYadav630/Leetcode/tree/master/3584-maximum-product-of-first-and-last-elements-of-a-subsequence) |
 | [3884-first-matching-character-from-both-ends](https://github.com/adityaYadav630/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
 |  |
