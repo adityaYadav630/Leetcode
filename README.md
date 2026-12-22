@@ -46,6 +46,7 @@
 | [2744-find-maximum-number-of-string-pairs](https://github.com/adityaYadav630/Leetcode/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [2747-count-zero-request-servers](https://github.com/adityaYadav630/Leetcode/tree/master/2747-count-zero-request-servers) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/adityaYadav630/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
+| [2856-minimum-array-length-after-pair-removals](https://github.com/adityaYadav630/Leetcode/tree/master/2856-minimum-array-length-after-pair-removals) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/adityaYadav630/Leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/adityaYadav630/Leetcode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/adityaYadav630/Leetcode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -96,6 +97,7 @@
 | [2526-find-consecutive-integers-from-a-data-stream](https://github.com/adityaYadav630/Leetcode/tree/master/2526-find-consecutive-integers-from-a-data-stream) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/adityaYadav630/Leetcode/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [2747-count-zero-request-servers](https://github.com/adityaYadav630/Leetcode/tree/master/2747-count-zero-request-servers) |
+| [2856-minimum-array-length-after-pair-removals](https://github.com/adityaYadav630/Leetcode/tree/master/2856-minimum-array-length-after-pair-removals) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/adityaYadav630/Leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/adityaYadav630/Leetcode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/adityaYadav630/Leetcode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -199,6 +201,7 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/adityaYadav630/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/adityaYadav630/Leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/adityaYadav630/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2856-minimum-array-length-after-pair-removals](https://github.com/adityaYadav630/Leetcode/tree/master/2856-minimum-array-length-after-pair-removals) |
 ## Binary Tree
 |  |
 | ------- |
@@ -396,6 +399,7 @@
 | [0942-di-string-match](https://github.com/adityaYadav630/Leetcode/tree/master/0942-di-string-match) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/adityaYadav630/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/adityaYadav630/Leetcode/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
+| [2856-minimum-array-length-after-pair-removals](https://github.com/adityaYadav630/Leetcode/tree/master/2856-minimum-array-length-after-pair-removals) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/adityaYadav630/Leetcode/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 | [3584-maximum-product-of-first-and-last-elements-of-a-subsequence](https://github.com/adityaYadav630/Leetcode/tree/master/3584-maximum-product-of-first-and-last-elements-of-a-subsequence) |
 | [3884-first-matching-character-from-both-ends](https://github.com/adityaYadav630/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
@@ -413,6 +417,7 @@
 | [2029-stone-game-ix](https://github.com/adityaYadav630/Leetcode/tree/master/2029-stone-game-ix) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/adityaYadav630/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/adityaYadav630/Leetcode/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2856-minimum-array-length-after-pair-removals](https://github.com/adityaYadav630/Leetcode/tree/master/2856-minimum-array-length-after-pair-removals) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/adityaYadav630/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/adityaYadav630/Leetcode/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/adityaYadav630/Leetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -494,6 +499,7 @@
 | [2029-stone-game-ix](https://github.com/adityaYadav630/Leetcode/tree/master/2029-stone-game-ix) |
 | [2423-remove-letter-to-equalize-frequency](https://github.com/adityaYadav630/Leetcode/tree/master/2423-remove-letter-to-equalize-frequency) |
 | [2526-find-consecutive-integers-from-a-data-stream](https://github.com/adityaYadav630/Leetcode/tree/master/2526-find-consecutive-integers-from-a-data-stream) |
+| [2856-minimum-array-length-after-pair-removals](https://github.com/adityaYadav630/Leetcode/tree/master/2856-minimum-array-length-after-pair-removals) |
 | [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/adityaYadav630/Leetcode/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/adityaYadav630/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Game Theory
